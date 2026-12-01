@@ -1,0 +1,12 @@
+
+{
+  "title": "Urban Clothing",
+  "description": "Shop affordable, minimalist streetwear for everyday style, with product search, shopping cart, and convenient checkout for students and young fashion enthusiasts.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
